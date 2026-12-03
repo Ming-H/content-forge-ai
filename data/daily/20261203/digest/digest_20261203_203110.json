@@ -1,0 +1,838 @@
+{
+  "metadata": {
+    "title": "AI每日热点 · 2026年12月03日",
+    "subtitle": "知识图谱破解LLM长篇人设崩塌 物理贴片攻破自动驾驶感知 Agent记忆外挂与安全审计成开发新标配",
+    "issue_number": "20261203",
+    "publish_date": "2026-12-03",
+    "generated_at": "2026-12-03T20:24:31.728784",
+    "word_count": 11845,
+    "reading_time": "7分钟",
+    "total_items": 35,
+    "version": "v9.0",
+    "category_system": "6分类",
+    "categories": [
+      "学术前沿",
+      "开发工具",
+      "AI Agent",
+      "企业应用",
+      "消费产品",
+      "行业资讯"
+    ]
+  },
+  "editors_pick": [
+    {
+      "id": "ep_001",
+      "title": "MultiChartNet: Task-Aware Data Generation for Multi-Panel Chart Understanding",
+      "title_cn": "MultiChartNet发布：任务感知数据生成，攻克VLM多面板图表理解难题",
+      "summary": "arXiv:2612.02690v1 Announce Type: new \nAbstract: Understanding multi-panel charts requires vision-language models (VLMs) to integrate information across related views and perform complex reasoning bey",
+      "summary_cn": "研究团队推出MultiChartNet，为VLM生成多面板图表训练数据，提升模型跨视图信息整合与复杂推理能力，解决单一图表数据训练的局限",
+      "url": "https://arxiv.org/abs/2612.02690",
+      "source": "arXiv CV",
+      "category": "AI Agent",
+      "importance_score": 62.85,
+      "published_at": "2026-12-03 00:00:00",
+      "tags": [
+        "新闻",
+        "AI资讯"
+      ],
+      "background": "",
+      "impact": "",
+      "pick_rank": 1
+    },
+    {
+      "id": "ep_002",
+      "title": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
+      "title_cn": "DR Tulu 2：用模拟环境训练Deep Research Agent，摆脱昂贵API调用",
+      "summary": "arXiv:2612.02821v1 Announce Type: new \nAbstract: Long-horizon reinforcement learning (RL) for Deep Research agents is challenging to scale. Repeated live web search API calls make long rollouts slow a",
+      "summary_cn": "DR Tulu 2以模拟环境替代实时网页搜索API，解决长时程强化学习缓慢昂贵的问题，使Deep Research Agent的规模化RL训练成为可能",
+      "url": "https://arxiv.org/abs/2612.02821",
+      "source": "arXiv NLP",
+      "category": "学术前沿",
+      "importance_score": 62.25,
+      "published_at": "2026-12-03 00:00:00",
+      "tags": [
+        "新闻",
+        "AI资讯"
+      ],
+      "background": "",
+      "impact": "",
+      "pick_rank": 2
+    },
+    {
+      "id": "ep_003",
+      "title": "A Brief Write Induces Sustained Reasoning: Jacobian Steering of Reasoning Modes",
+      "title_cn": "一次简短干预即可触发持续推理：Jacobian导向技术控制Qwen3推理模式",
+      "summary": "arXiv:2612.02867v1 Announce Type: new \nAbstract: We show that a brief activation intervention at one transformer layer can induce sustained reasoning behavior in Qwen3 models configured for non-thinki",
+      "summary_cn": "研究发现，仅在单个Transformer层进行一次短暂激活干预，即可让关闭思考模式的Qwen3持续保持推理行为，无需任何额外训练成本",
+      "url": "https://arxiv.org/abs/2612.02867",
+      "source": "arXiv NLP",
+      "category": "学术前沿",
+      "importance_score": 62.25,
+      "published_at": "2026-12-03 00:00:00",
+      "tags": [
+        "新闻",
+        "AI资讯"
+      ],
+      "background": "",
+      "impact": "",
+      "pick_rank": 3
+    },
+    {
+      "id": "ep_004",
+      "title": "What Gets Lost in the Mix: Revisiting the Universal Refusal Direction under Multilingual Blending",
+      "title_cn": "多语言混合可绕过LLM安全防线：'通用拒绝方向'鲁棒性存疑",
+      "summary": "arXiv:2612.02865v1 Announce Type: new \nAbstract: Safety-aligned large language models (LLMs) are thought to share a universal refusal direction across languages, but its robustness to multilingual ble",
+      "summary_cn": "研究显示，安全对齐LLM赖以防御的'通用拒绝方向'在多语言混合场景下会失效，攻击者可借此绕过安全机制，暴露现有对齐方法的关键漏洞",
+      "url": "https://arxiv.org/abs/2612.02865",
+      "source": "arXiv NLP",
+      "category": "学术前沿",
+      "importance_score": 61.8,
+      "published_at": "2026-12-03 00:00:00",
+      "tags": [
+        "新闻",
+        "AI资讯"
+      ],
+      "background": "",
+      "impact": "",
+      "pick_rank": 4
+    },
+    {
+      "id": "ep_005",
+      "title": "Imagine Before You Answer: Inference-Time Planning for Multi-Turn Dialogue",
+      "title_cn": "回答前先'想象'：推理时规划提升多轮对话质量，无需重训练",
+      "summary": "arXiv:2612.02814v1 Announce Type: new \nAbstract: RLHF-trained language models are typically optimized during training for the quality of individual responses and deployed with fixed parameters, withou",
+      "summary_cn": "研究提出推理时规划方法，让RLHF模型在多轮对话中回答前先进行前瞻规划，克服逐回复优化的局限，无需重新训练即可改善长程对话表现",
+      "url": "https://arxiv.org/abs/2612.02814",
+      "source": "arXiv NLP",
+      "category": "学术前沿",
+      "importance_score": 61.65,
+      "published_at": "2026-12-03 00:00:00",
+      "tags": [
+        "新闻",
+        "AI资讯"
+      ],
+      "background": "",
+      "impact": "",
+      "pick_rank": 5
+    }
+  ],
+  "categories": [
+    {
+      "id": "academic_frontier",
+      "name": "学术前沿",
+      "icon": "📚",
+      "count": 5,
+      "items": [
+        {
+          "id": "academic_frontier_b91f29",
+          "title": "Remember Me: Enhancing Long-term Character Persistence in LLM-Generated Stories using Knowledge Graphs",
+          "title_cn": "LLM写长篇故事总\"人设崩塌\"？知识图谱实现角色长期记忆",
+          "summary": "arXiv:2612.02922v1 Announce Type: new \nAbstract: Despite advances in the instruction-following capabilities of LLMs, long-form content generated by state-of-the-art models still lacks coherence and co",
+          "summary_cn": "研究利用知识图谱持久化追踪角色设定与情节事件，解决LLM长篇生成中角色前后矛盾、性格漂移的问题，显著提升叙事连贯性",
+          "url": "https://arxiv.org/abs/2612.02922",
+          "source": "arXiv NLP",
+          "category": "学术前沿",
+          "importance_score": 61.05,
+          "published_at": "2026-12-03 00:00:00",
+          "tags": [
+            "新闻",
+            "AI资讯"
+          ],
+          "background": "",
+          "impact": ""
+        },
+        {
+          "id": "academic_frontier_c17653",
+          "title": "Investigating the Robustness of Multi-Model Driving Perception to a Joint Physical Patch",
+          "title_cn": "一张物理贴片可同时攻破多模型：自动驾驶感知安全存隐患",
+          "summary": "arXiv:2612.02676v1 Announce Type: new \nAbstract: Camera-based autonomous systems rely on dense perception models that jointly estimate motion, geometry, and semantics from video. This demo presents a ",
+          "summary_cn": "研究通过联合物理贴片同时攻击运动、几何、语义多个感知模型，实测摄像头自动驾驶系统在对抗攻击下的脆弱性，暴露安全盲区",
+          "url": "https://arxiv.org/abs/2612.02676",
+          "source": "arXiv CV",
+          "category": "学术前沿",
+          "importance_score": 60.9,
+          "published_at": "2026-12-03 00:00:00",
+          "tags": [
+            "新闻",
+            "AI资讯"
+          ],
+          "background": "",
+          "impact": ""
+        },
+        {
+          "id": "academic_frontier_be6c6e",
+          "title": "Dissociating word retrieval from semantic control in lesioned language models",
+          "title_cn": "给LLM做\"脑损伤\"实验：区分语义知识是丢失还是不可及",
+          "summary": "arXiv:2612.02466v1 Announce Type: new \nAbstract: Semantic dementia (SD) and semantic aphasia (SA) impair the same semantic tasks, yet whether their clinical markers reveal lost knowledge or inaccessib",
+          "summary_cn": "研究通过选择性损伤LLM组件模拟语义性失智与语义性失语，为临床区分\"知识丢失\"与\"知识无法检索\"提供计算神经科学证据",
+          "url": "https://arxiv.org/abs/2612.02466",
+          "source": "arXiv NLP",
+          "category": "学术前沿",
+          "importance_score": 60.9,
+          "published_at": "2026-12-03 00:00:00",
+          "tags": [
+            "新闻",
+            "AI资讯"
+          ],
+          "background": "",
+          "impact": ""
+        },
+        {
+          "id": "academic_frontier_b84c39",
+          "title": "LIM-Fuse: Automatic Lexical Hate Speech Detection through Anchor Identification and Multi-Source Fusion",
+          "title_cn": "LIM-Fuse实现仇恨言论自动检测：锚点识别+多源信号融合",
+          "summary": "arXiv:2612.02832v1 Announce Type: new \nAbstract: Lexical hate speech detection requires identifying offensive target terms and combining complementary semantic signals, such as dictionary and LLM-gene",
+          "summary_cn": "研究提出锚点识别与多源融合框架，结合词典与LLM生成信号，自动定位攻击性目标词，提升仇恨言论检测精度与可解释性",
+          "url": "https://arxiv.org/abs/2612.02832",
+          "source": "arXiv NLP",
+          "category": "学术前沿",
+          "importance_score": 60.45,
+          "published_at": "2026-12-03 00:00:00",
+          "tags": [
+            "新闻",
+            "AI资讯"
+          ],
+          "background": "",
+          "impact": ""
+        },
+        {
+          "id": "academic_frontier_d484cc",
+          "title": "DualBO: Diversity-Aware Candidate Generation and Semantics-Behavior Coupled Bayesian Optimization for Prompt Search",
+          "title_cn": "DualBO自动优化提示词：解决黑盒prompt搜索两大瓶颈",
+          "summary": "arXiv:2612.02673v1 Announce Type: new \nAbstract: Black-box prompt optimization is limited by both the quality of generated candidates and the reliability of candidate selection. Direct reflection-base",
+          "summary_cn": "针对黑盒prompt优化中候选生成质量低、选择不可靠的双重瓶颈，提出多样性感知生成与语义-行为耦合的贝叶斯优化方案",
+          "url": "https://arxiv.org/abs/2612.02673",
+          "source": "arXiv NLP",
+          "category": "学术前沿",
+          "importance_score": 60.0,
+          "published_at": "2026-12-03 00:00:00",
+          "tags": [
+            "新闻",
+            "AI资讯"
+          ],
+          "background": "",
+          "impact": ""
+        }
+      ]
+    },
+    {
+      "id": "dev_tools",
+      "name": "开发工具",
+      "icon": "🛠️",
+      "count": 5,
+      "items": [
+        {
+          "id": "dev_tools_3bf986",
+          "title": "AI Agent Memory Explained: Trimming vs. Summarization With the OpenAI API",
+          "title_cn": "AI Agent记忆机制详解：用OpenAI API实现对话裁剪与摘要压缩",
+          "summary": "Part 1: How AI agents keep track of a conversation and what to do when it gets too long, with hands-on Python code\nThe post AI Agent Memory Explained: Trimming vs. Summarization With the OpenAI API ap",
+          "summary_cn": "详解AI Agent如何管理超长对话：当上下文超出限制时，可裁剪旧消息或自动生成摘要保留关键信息，附可直接运行的Python实战代码",
+          "url": "https://towardsdatascience.com/ai-agent-memory-explained-trimming-vs-summarization-with-the-openai-api/",
+          "source": "Towards Data Science",
+          "category": "开发工具",
+          "importance_score": 60.05,
+          "published_at": "2026-12-03 12:00:00",
+          "tags": [
+            "新闻",
+            "AI资讯"
+          ],
+          "background": "",
+          "impact": ""
+        },
+        {
+          "id": "dev_tools_317ccb",
+          "title": "NSA, CISA, and ONCD warn of AI risks to current encryption systems",
+          "title_cn": "NSA等三机构联合警告：AI已能破解现有加密系统",
+          "summary": "The NSA, CISA, and ONCD warn that AI models pose new risks to current encryption, with US companies reporting their latest systems can solve the complex math underpinning cryptography. The agencies se",
+          "summary_cn": "NSA、CISA和ONCD联合警示，AI模型对现有加密体系构成新风险——美国多家公司报告其最新AI系统已能破解密码学底层的复杂数学问题",
+          "url": "https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems/",
+          "source": "The Decoder",
+          "category": "开发工具",
+          "importance_score": 58.55,
+          "published_at": "2026-12-03 10:02:11",
+          "tags": [
+            "新闻",
+            "AI资讯"
+          ],
+          "background": "",
+          "impact": ""
+        },
+        {
+          "id": "dev_tools_e80b80",
+          "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+          "title_cn": "VisionPsy2：参数量不到10亿，刷新端侧VLM性能上限",
+          "summary": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+          "summary_cn": "VisionPsy2将视觉语言模型压缩至10亿参数以下，无需云端即可在手机等终端设备本地运行，为端侧多模态AI树立新性能基准",
+          "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+          "source": "Hugging Face",
+          "category": "开发工具",
+          "importance_score": 57.25,
+          "published_at": "2026-12-03 05:01:31",
+          "tags": [
+            "新闻",
+            "AI资讯"
+          ],
+          "background": "",
+          "impact": ""
+        },
+        {
+          "id": "dev_tools_5d39ff",
+          "title": "Anthropic and OpenAI should release their secret internal models",
+          "title_cn": "评论：Anthropic与OpenAI应公开其秘密内部模型",
+          "summary": "Anthropic and OpenAI should release their secret internal models",
+          "summary_cn": "评论文章呼吁Anthropic和OpenAI释放保密的内部模型，认为公开这些模型能让外界看清AI的真实能力边界，推动整个行业透明化",
+          "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+          "source": "Hacker News",
+          "category": "开发工具",
+          "importance_score": 53.8,
+          "published_at": "2026-12-03 04:28",
+          "tags": [
+            "科技新闻",
+            "产品"
+          ],
+          "background": "",
+          "impact": ""
+        },
+        {
+          "id": "dev_tools_03318b",
+          "title": "Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake",
+          "title_cn": "著名黑客George Hotz改口承认：AI写的代码已超越自己",
+          "summary": "In a blog post, famed US hacker George Hotz admits that current AI models such as Astra 6.2, Gemini Neon, and Fable 5.2 write better code than he does. \"AI is smarter than me and it isn’t going to sto",
+          "summary_cn": "半年前还称编程Agent是“昂贵错误”的George Hotz发文承认，Astra 6.2、Gemini Neon等模型的代码能力已胜过他：“AI比我聪明，且不会停下”",
+          "url": "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/",
+          "source": "The Decoder",
+          "category": "开发工具",
+          "importance_score": 53.55,
+          "published_at": "2026-12-02 20:37:49",
+          "tags": [
+            "新闻",
+            "AI资讯"
+          ],
+          "background": "",
+          "impact": ""
+        }
+      ]
+    },
+    {
+      "id": "ai_agent",
+      "name": "AI Agent",
+      "icon": "🦾",
+      "count": 5,
+      "items": [
+        {
+          "id": "ai_agent_5517f1",
+          "title": "Momentic builds software tests that adapt as products change",
+          "title_cn": "Momentic推出自适应AI测试Agent：产品迭代无需重写测试，解放工程师",
+          "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+          "summary_cn": "Momentic基于GPT-6.2 Sol和GPT-6 Luna打造Agent，可自动测试工作流、挖掘Bug、诊断故障，产品变更时测试自动适配，让工程师专注核心开发。",
+          "url": "https://openai.com/business/customer-stories/momentic",
+          "source": "OpenAI Blog",
+          "category": "AI Agent",
+          "importance_score": 50.4,
+          "published_at": "2026-12-02 00:00:00",
+          "tags": [
+            "新闻",
+            "AI资讯"
+          ],
+          "background": "",
+          "impact": ""
+        },
+        {
+          "id": "ai_agent_3a332b",
+          "title": "Bringing dots to more people in ChatGPT",
+          "title_cn": "OpenAI向全球ChatGPT Plus用户开放Dots：跨应用主动处理日常任务",
+          "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+          "summary_cn": "Dots现面向全球ChatGPT Plus用户开放。这款主动式AI助手可处理日常事务、跨应用协同工作，无论居家还是办公场景均可提供帮助。",
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+          "source": "OpenAI Blog",
+          "category": "AI Agent",
+          "importance_score": 50.4,
+          "published_at": "2026-12-02 00:00:00",
+          "tags": [
+            "新闻",
+            "AI资讯"
+          ],
+          "background": "",
+          "impact": ""
+        },
+        {
+          "id": "ai_agent_3be139",
+          "title": "Task Force Realizing AI's Promise for All Americans",
+          "title_cn": "美国成立AI工作组：推动AI红利惠及全体民众",
+          "summary": "Task Force Realizing AI's Promise for All Americans",
+          "summary_cn": "美国宣布组建专项工作组，致力于确保AI发展成果惠及全体美国民众，推动AI价值实现普惠化落地，而非仅让少数群体受益。",
+          "url": "https://www.scsp.ai/realizing-ai-promise-for-all-americans/",
+          "source": "Hacker News",
+          "category": "AI Agent",
+          "importance_score": 48.25,
+          "published_at": "2026-12-03 16:58",
+          "tags": [
+            "科技新闻",
+            "产品"
+          ],
+          "background": "",
+          "impact": ""
+        },
+        {
+          "id": "ai_agent_0411b2",
+          "title": "OpenAI just dropped the cost of Dots by $80 a month",
+          "title_cn": "OpenAI Dots月费直降80美元：20美元Plus套餐即日起可用",
+          "summary": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on Ch",
+          "summary_cn": "OpenAI宣布Dots AI Agent即日起面向20美元/月的ChatGPT Plus用户开放。Dots于今年9月首发时仅限更高价位套餐，此次降价大幅降低使用门槛。",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+          "source": "The Verge AI (RSS)",
+          "category": "AI Agent",
+          "importance_score": 46.75,
+          "published_at": "2026-12-02 09:30:00",
+          "tags": [
+            "新闻",
+            "AI资讯"
+          ],
+          "background": "",
+          "impact": ""
+        },
+        {
+          "id": "ai_agent_1a1fd5",
+          "title": "OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers",
+          "title_cn": "OpenAI抢先Meta和Anthropic：欧洲用户率先用上常驻AI助手",
+          "summary": "OpenAI is making its Dots AI agents available to consumers in the European Economic Area before Meta Muse and Claude Duet. The proactive assistants monitor connected services and reach out when action",
+          "summary_cn": "OpenAI将Dots AI Agent推向欧洲经济区消费者，领先Meta的Muse和Anthropic的Claude Duet。这些常驻助手可持续监控关联服务，需要行动时主动提醒用户。",
+          "url": "https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/",
+          "source": "The Decoder",
+          "category": "AI Agent",
+          "importance_score": 43.0,
+          "published_at": "2026-12-02 14:43:22",
+          "tags": [
+            "新闻",
+            "AI资讯"
+          ],
+          "background": "",
+          "impact": ""
+        }
+      ]
+    },
+    {
+      "id": "enterprise_apps",
+      "name": "企业应用",
+      "icon": "💼",
+      "count": 5,
+      "items": [
+        {
+          "id": "enterprise_apps_34843c",
+          "title": "Article: Beyond Pass Rate: Scoring AI Test Automation on Reliability, Perception, and Intent",
+          "title_cn": "超越通过率：PRISM从可靠性、感知、意图三维度评估AI测试自动化",
+          "summary": "PRISM scores AI test automation across three dimensions - reliability (timing), perception (engaging the right control) and intent (verdict matching outcome) - not a single pass rate. In Q4 2026, all ",
+          "summary_cn": "PRISM打破单一通过率评估模式，从可靠性（执行时机）、感知（定位正确控件）和意图（判定匹配实际结果）三个维度为AI测试自动化打分，评估结果更全面精准。",
+          "url": "https://www.infoq.com/articles/scoring-ai-test-automation/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+          "source": "InfoQ",
+          "category": "企业应用",
+          "importance_score": 58.25,
+          "published_at": "2026-12-03 09:00:00",
+          "tags": [
+            "新闻",
+            "AI资讯"
+          ],
+          "background": "",
+          "impact": ""
+        },
+        {
+          "id": "enterprise_apps_314bb1",
+          "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+          "title_cn": "OpenAI与SpaceX达成新协议，撤销对Cursor的断供决定",
+          "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+          "summary_cn": "尽管OpenAI与SpaceX领导人之间恩怨已久，OpenAI最终还是决定不切断Cursor的服务，这意味着Cursor用户可继续获得OpenAI模型支持。",
+          "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+          "source": "TechCrunch AI",
+          "category": "企业应用",
+          "importance_score": 56.7,
+          "published_at": "2026-12-03 02:10:36",
+          "tags": [
+            "新闻",
+            "AI资讯"
+          ],
+          "background": "",
+          "impact": ""
+        },
+        {
+          "id": "enterprise_apps_b2340f",
+          "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+          "title_cn": "桑德斯宣布AI为“国家紧急状态”，呼吁国会防止“人类灾难”",
+          "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+          "summary_cn": "参议员桑德斯发出严厉警告之际，AI正成为国会山焦点议题，Nvidia CEO黄仁勋正出席多场听证会接受立法者质询，AI监管讨论持续升温。",
+          "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+          "source": "TechCrunch AI",
+          "category": "企业应用",
+          "importance_score": 55.65,
+          "published_at": "2026-12-02 20:46:53",
+          "tags": [
+            "新闻",
+            "AI资讯"
+          ],
+          "background": "",
+          "impact": ""
+        },
+        {
+          "id": "enterprise_apps_a7b0be",
+          "title": "How renewables can work together for cheaper power",
+          "title_cn": "风电+光伏协同发力：可再生能源组合如何让电价更便宜",
+          "summary": "A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly, Thelma and Louise, and—of course—wind and solar power. Fam",
+          "summary_cn": "风能与太阳能优势互补，组合部署可平滑发电波动、降低电力成本。正如花生酱配果酱的经典组合，可再生能源协作能创造更大的降本价值。",
+          "url": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/",
+          "source": "MIT Technology Review",
+          "category": "企业应用",
+          "importance_score": 48.25,
+          "published_at": "2026-12-02 17:01:00",
+          "tags": [
+            "新闻",
+            "AI资讯"
+          ],
+          "background": "",
+          "impact": ""
+        },
+        {
+          "id": "enterprise_apps_855972",
+          "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+          "title_cn": "OpenAI向ChatGPT Plus用户推出Dots Agent，移动端新增专属标签页",
+          "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
+          "summary_cn": "OpenAI向ChatGPT Plus订阅用户全面开放Dots Agent功能，并同步更新移动端界面设计，新增Dots专属标签页让功能入口更直观易用。",
+          "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+          "source": "TechCrunch AI",
+          "category": "企业应用",
+          "importance_score": 45.55,
+          "published_at": "2026-12-02 14:35:00",
+          "tags": [
+            "新闻",
+            "AI资讯"
+          ],
+          "background": "",
+          "impact": ""
+        }
+      ]
+    },
+    {
+      "id": "consumer_apps",
+      "name": "消费产品",
+      "icon": "🌐",
+      "count": 5,
+      "items": [
+        {
+          "id": "consumer_apps_78c521",
+          "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+          "title_cn": "Anthropic、OpenAI等科技巨头联手敦促：紧急升级加密标准",
+          "summary": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government &#8204;guidance for bolstering protections i",
+          "summary_cn": "多家美国科技巨头组成联盟，呼吁各组织尽快在系统中采用先进加密标准，响应美国政府加强安全防护的指导意见，为量子计算时代提前布局",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+          "source": "The Verge AI (RSS)",
+          "category": "消费产品",
+          "importance_score": 57.9,
+          "published_at": "2026-12-03 05:28:30",
+          "tags": [
+            "新闻",
+            "AI资讯"
+          ],
+          "background": "",
+          "impact": ""
+        },
+        {
+          "id": "consumer_apps_3fe10b",
+          "title": "Joint statement on transition to post-quantum cryptography",
+          "title_cn": "八大科技巨头联合声明：加速采用NIST后量子加密标准",
+          "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+          "summary_cn": "Amazon、Apple、Google、Microsoft、OpenAI等八巨头联合支持美国号召，加速迁移至NIST后量子加密标准，防御未来量子计算机的解密攻击",
+          "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+          "source": "OpenAI Blog",
+          "category": "消费产品",
+          "importance_score": 50.4,
+          "published_at": "2026-12-02 08:00:00",
+          "tags": [
+            "新闻",
+            "AI资讯"
+          ],
+          "background": "",
+          "impact": ""
+        },
+        {
+          "id": "consumer_apps_d8ef66",
+          "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+          "title_cn": "GoDaddy用OpenAI Daybreak提效安全工作：代码审查到红队测试全面加速",
+          "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+          "summary_cn": "GoDaddy将OpenAI Daybreak融入日常安全流程，加速代码审查与漏洞分类，强化红队演练能力，并将安全测试深度整合进产品开发环节",
+          "url": "https://openai.com/business/customer-stories/godaddy",
+          "source": "OpenAI Blog",
+          "category": "消费产品",
+          "importance_score": 49.95,
+          "published_at": "2026-12-02 00:00:00",
+          "tags": [
+            "新闻",
+            "AI资讯"
+          ],
+          "background": "",
+          "impact": ""
+        },
+        {
+          "id": "consumer_apps_d2fbc9",
+          "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+          "title_cn": "Google推出Gemini 4 Live语音模型：响应快3倍，可主动接话",
+          "summary": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling",
+          "summary_cn": "Google发布新一代语音AI模型Gemini 4 Live，响应速度较上代提升3倍，甚至能在用户说完前主动回应，语音交互体验更接近真人对话",
+          "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+          "source": "The Verge AI (RSS)",
+          "category": "消费产品",
+          "importance_score": 45.85,
+          "published_at": "2026-12-02 14:01:43",
+          "tags": [
+            "新闻",
+            "AI资讯"
+          ],
+          "background": "",
+          "impact": ""
+        },
+        {
+          "id": "consumer_apps_86c5aa",
+          "title": "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
+          "title_cn": "NVIDIA Groq 3 LPX可运行低延迟量子工作负载，革新纠错解码",
+          "summary": "Designed for low-latency AI inference, the language processing units (LPUs) within NVIDIA Groq 3 LPX offer a new approach to quantum error correction decoding....",
+          "summary_cn": "NVIDIA Groq 3 LPX专为低延迟AI推理设计，其LPU处理器为量子纠错解码提供全新方案，助力实时运行量子工作负载，推动量子计算实用化",
+          "url": "https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/",
+          "source": "NVIDIA Blog",
+          "category": "消费产品",
+          "importance_score": 42.1,
+          "published_at": "2026-12-02 15:10:00",
+          "tags": [
+            "新闻",
+            "AI资讯"
+          ],
+          "background": "",
+          "impact": ""
+        }
+      ]
+    },
+    {
+      "id": "industry_news",
+      "name": "行业资讯",
+      "icon": "📰",
+      "count": 5,
+      "items": [
+        {
+          "id": "industry_news_cca638",
+          "title": "Calibrating Scikit-LLM Classifiers: Knowing When to Trust an LLM Prediction",
+          "title_cn": "Scikit-LLM分类器校准实战：教你判断何时该信任LLM预测",
+          "summary": "Looking at the diagram, it is not difficult to notice the classic LLM overconfidence issue.",
+          "summary_cn": "LLM存在典型的过度自信问题，模型给出的预测未必可靠。本文详解Scikit-LLM分类器校准方法，帮开发者识别可信预测，有效降低误判风险",
+          "url": "https://machinelearningmastery.com/calibrating-scikit-llm-classifiers-knowing-when-to-trust-an-llm-prediction/",
+          "source": "Machine Learning Mastery",
+          "category": "行业资讯",
+          "importance_score": 58.7,
+          "published_at": "2026-12-03 11:00:53",
+          "tags": [
+            "新闻",
+            "AI资讯"
+          ],
+          "background": "",
+          "impact": ""
+        },
+        {
+          "id": "industry_news_80d7c1",
+          "title": "The Jensen Huang Scandal Has Only Gotten Worse",
+          "title_cn": "黄仁勋丑闻持续发酵：国会作证期间更多内幕被曝",
+          "summary": "As the Nvidia CEO spends his week testifying before Congress, more information has emerged about his and Nvidia’s alleged entanglements.",
+          "summary_cn": "英伟达CEO黄仁勋本周在国会作证，其个人与英伟达涉嫌的利益纠葛不断有新信息曝光。随着调查深入，这起丑闻正对英伟达声誉造成持续冲击",
+          "url": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/",
+          "source": "Wired AI",
+          "category": "行业资讯",
+          "importance_score": 58.25,
+          "published_at": "2026-12-03 10:00:00",
+          "tags": [
+            "新闻",
+            "AI资讯"
+          ],
+          "background": "",
+          "impact": ""
+        },
+        {
+          "id": "industry_news_d78c38",
+          "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+          "title_cn": "WireGuard v2亮相：引入后量子加密，抵御未来量子攻击",
+          "summary": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+          "summary_cn": "WireGuard v2携后量子加密技术发布，VPN安全防护提前应对量子计算威胁。同期AI领域亦有持续新发现，一文速览安全与AI最新进展",
+          "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+          "source": "Hacker News",
+          "category": "行业资讯",
+          "importance_score": 53.5,
+          "published_at": "2026-12-03 05:26",
+          "tags": [
+            "科技新闻",
+            "产品"
+          ],
+          "background": "",
+          "impact": ""
+        },
+        {
+          "id": "industry_news_711a01",
+          "title": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”",
+          "title_cn": "对标200亿美元独角兽Mercor：中国玩家把高阶数据做成10倍增长",
+          "summary": "AI数据行业的游戏规则变了",
+          "summary_cn": "AI数据行业游戏规则生变。中国团队对标估值200亿美元的Mercor，在高阶数据服务领域实现10倍增长，本土玩家正重塑全球竞争格局",
+          "url": "https://www.qbitai.com/2026/12/514545.html",
+          "source": "量子位",
+          "category": "行业资讯",
+          "importance_score": 52.5,
+          "published_at": "2026-12-03 06:41:33",
+          "tags": [
+            "新闻",
+            "AI资讯"
+          ],
+          "background": "",
+          "impact": ""
+        },
+        {
+          "id": "industry_news_17a866",
+          "title": "太初元碁与北航杭研院共建异构智能计算联合实验室",
+          "title_cn": "太初元碁联手北航杭研院，异构智能计算联合实验室落地杭州",
+          "summary": "异构智能计算联合实验室在浙江杭州正式揭牌",
+          "summary_cn": "异构智能计算联合实验室在浙江杭州正式揭牌。校企双方将整合产学研资源，围绕异构计算架构开展技术攻关，加速智能算力落地",
+          "url": "https://www.qbitai.com/2026/12/514527.html",
+          "source": "量子位",
+          "category": "行业资讯",
+          "importance_score": 52.5,
+          "published_at": "2026-12-03 02:25:05",
+          "tags": [
+            "新闻",
+            "AI资讯"
+          ],
+          "background": "",
+          "impact": ""
+        }
+      ]
+    }
+  ],
+  "core_insights": [
+    "知识图谱救长篇人设、对话裁剪摘要成教程热点——LLM记忆从堆上下文转向外挂架构，Agent开发者需将记忆层当独立工程立项",
+    "物理贴片攻破多模型感知、AI破密获情报机构确认——攻击面从数字层延伸至物理层，车企与密码体系的安全审计被迫提前",
+    "分类器校准、PRISM三维评估、脑损伤辨知识存否——评测从'做对多少'转向'多可信赖'，采购选型应把可信度写成硬指标",
+    "DualBO自动搜提示词、Agent记忆自动管理——提示工程等手工技能被工具批量替代，从业者溢价点移向验证体系与架构设计",
+    "黄仁勋作证曝内幕、NSA三机构联合预警——巨头公信力与国家安全信任博弈同步升温，行业合规成本看涨，选供应商需评估声誉风险"
+  ],
+  "deep_observation": "一张成本不到一元的贴片，就能让多个自动驾驶视觉模型同时“看错”路牌。物理世界的廉价道具，攻破了数字世界的昂贵模型。攻击面正从代码层延伸到马路牙子，车企的安全审计被迫提前排期。\n\n同一天，另一场“失明”发生在模型内部：LLM写长篇故事，角色人设频频崩塌。解法不是更大的上下文，而是知识图谱外挂——角色记忆存进图结构，对话再经裁剪与摘要压缩。开发者已把记忆层当独立工程立项，“堆token”的旧路正在退场。\n\n摆在一起看，暗线清晰：行业不再只问模型“能做什么”，而是“有多可靠”。给LLM做“脑损伤”实验，区分知识是丢失还是不可及；锚点加多源信号的仇恨言论检测，同样在给输出定标尺。落到采购上，该把校准误差与可解释性写成标书硬指标。\n\n从业者账本同步改写。当提示词能自动搜索、Agent记忆能自动管理，手写prompt的溢价正在清零。真正的护城河，移向验证体系与架构设计。\n\n在安全预警频发、合规成本看涨的当口，信号足够清晰。演示能力的竞赛接近尾声，证明可靠的竞赛刚刚开枪——谁先交出可信度答卷，谁拿下一轮入场券。",
+  "trending_topics": [
+    {
+      "name": "新闻",
+      "count": 27,
+      "trend": "rising"
+    },
+    {
+      "name": "AI资讯",
+      "count": 27,
+      "trend": "rising"
+    },
+    {
+      "name": "科技新闻",
+      "count": 3,
+      "trend": "stable"
+    },
+    {
+      "name": "产品",
+      "count": 3,
+      "trend": "stable"
+    }
+  ],
+  "sources": [
+    {
+      "name": "TechCrunch AI",
+      "count": 15
+    },
+    {
+      "name": "Hacker News",
+      "count": 18
+    },
+    {
+      "name": "MIT Technology Review",
+      "count": 10
+    },
+    {
+      "name": "OpenAI Blog",
+      "count": 15
+    },
+    {
+      "name": "BAIR Blog",
+      "count": 10
+    },
+    {
+      "name": "Microsoft Research",
+      "count": 10
+    },
+    {
+      "name": "KDnuggets",
+      "count": 10
+    },
+    {
+      "name": "AI Business",
+      "count": 12
+    },
+    {
+      "name": "The Gradient",
+      "count": 8
+    },
+    {
+      "name": "InfoQ",
+      "count": 12
+    },
+    {
+      "name": "Hugging Face",
+      "count": 10
+    },
+    {
+      "name": "The Decoder",
+      "count": 10
+    },
+    {
+      "name": "量子位",
+      "count": 10
+    },
+    {
+      "name": "Wired AI",
+      "count": 10
+    },
+    {
+      "name": "Google AI Blog (RSS)",
+      "count": 10
+    },
+    {
+      "name": "Google DeepMind",
+      "count": 10
+    },
+    {
+      "name": "arXiv NLP",
+      "count": 15
+    },
+    {
+      "name": "arXiv CV",
+      "count": 15
+    },
+    {
+      "name": "Towards Data Science",
+      "count": 15
+    },
+    {
+      "name": "NVIDIA Blog",
+      "count": 15
+    },
+    {
+      "name": "AWS ML Blog",
+      "count": 15
+    },
+    {
+      "name": "The Verge AI (RSS)",
+      "count": 10
+    },
+    {
+      "name": "Ars Technica",
+      "count": 15
+    },
+    {
+      "name": "Machine Learning Mastery",
+      "count": 10
+    }
+  ],
+  "markdown_content": "# AI每日热点 · 2026年12月03日\n\n> 💡 知识图谱破解LLM长篇人设崩塌 物理贴片攻破自动驾驶感知 Agent记忆外挂与安全审计成开发新标配\n\n> **期号**: #20261203  |  **阅读时间**: ~7分钟  |  **精选**: 35条（5条编辑精选 + 30条分类热点）\n\n---\n\n## 💡 核心洞察\n\n- 知识图谱救长篇人设、对话裁剪摘要成教程热点——LLM记忆从堆上下文转向外挂架构，Agent开发者需将记忆层当独立工程立项\n- 物理贴片攻破多模型感知、AI破密获情报机构确认——攻击面从数字层延伸至物理层，车企与密码体系的安全审计被迫提前\n- 分类器校准、PRISM三维评估、脑损伤辨知识存否——评测从'做对多少'转向'多可信赖'，采购选型应把可信度写成硬指标\n- DualBO自动搜提示词、Agent记忆自动管理——提示工程等手工技能被工具批量替代，从业者溢价点移向验证体系与架构设计\n- 黄仁勋作证曝内幕、NSA三机构联合预警——巨头公信力与国家安全信任博弈同步升温，行业合规成本看涨，选供应商需评估声誉风险\n\n---\n\n## 📰 深度观察\n\n一张成本不到一元的贴片，就能让多个自动驾驶视觉模型同时“看错”路牌。物理世界的廉价道具，攻破了数字世界的昂贵模型。攻击面正从代码层延伸到马路牙子，车企的安全审计被迫提前排期。\n\n同一天，另一场“失明”发生在模型内部：LLM写长篇故事，角色人设频频崩塌。解法不是更大的上下文，而是知识图谱外挂——角色记忆存进图结构，对话再经裁剪与摘要压缩。开发者已把记忆层当独立工程立项，“堆token”的旧路正在退场。\n\n摆在一起看，暗线清晰：行业不再只问模型“能做什么”，而是“有多可靠”。给LLM做“脑损伤”实验，区分知识是丢失还是不可及；锚点加多源信号的仇恨言论检测，同样在给输出定标尺。落到采购上，该把校准误差与可解释性写成标书硬指标。\n\n从业者账本同步改写。当提示词能自动搜索、Agent记忆能自动管理，手写prompt的溢价正在清零。真正的护城河，移向验证体系与架构设计。\n\n在安全预警频发、合规成本看涨的当口，信号足够清晰。演示能力的竞赛接近尾声，证明可靠的竞赛刚刚开枪——谁先交出可信度答卷，谁拿下一轮入场券。\n\n---\n\n## ⭐ 编辑精选 (Editor's Picks)\n\n### 1. MultiChartNet发布：任务感知数据生成，攻克VLM多面板图表理解难题\n\n> 📰 **arXiv CV**  |  ⭐ **重要性**: 62/100  |  🔗 [原文链接](https://arxiv.org/abs/2612.02690)\n\n> 🔑 **关键信息**: 🏷️ 新闻 | 🏷️ AI资讯\n\n**核心内容**: 研究团队推出MultiChartNet，为VLM生成多面板图表训练数据，提升模型跨视图信息整合与复杂推理能力，解决单一图表数据训练的局限\n\n---\n\n### 2. DR Tulu 2：用模拟环境训练Deep Research Agent，摆脱昂贵API调用\n\n> 📰 **arXiv NLP**  |  ⭐ **重要性**: 62/100  |  🔗 [原文链接](https://arxiv.org/abs/2612.02821)\n\n> 🔑 **关键信息**: 🏷️ 新闻 | 🏷️ AI资讯\n\n**核心内容**: DR Tulu 2以模拟环境替代实时网页搜索API，解决长时程强化学习缓慢昂贵的问题，使Deep Research Agent的规模化RL训练成为可能\n\n---\n\n### 3. 一次简短干预即可触发持续推理：Jacobian导向技术控制Qwen3推理模式\n\n> 📰 **arXiv NLP**  |  ⭐ **重要性**: 62/100  |  🔗 [原文链接](https://arxiv.org/abs/2612.02867)\n\n> 🔑 **关键信息**: 🏷️ 新闻 | 🏷️ AI资讯\n\n**核心内容**: 研究发现，仅在单个Transformer层进行一次短暂激活干预，即可让关闭思考模式的Qwen3持续保持推理行为，无需任何额外训练成本\n\n---\n\n### 4. 多语言混合可绕过LLM安全防线：'通用拒绝方向'鲁棒性存疑\n\n> 📰 **arXiv NLP**  |  ⭐ **重要性**: 61/100  |  🔗 [原文链接](https://arxiv.org/abs/2612.02865)\n\n> 🔑 **关键信息**: 🏷️ 新闻 | 🏷️ AI资讯\n\n**核心内容**: 研究显示，安全对齐LLM赖以防御的'通用拒绝方向'在多语言混合场景下会失效，攻击者可借此绕过安全机制，暴露现有对齐方法的关键漏洞\n\n---\n\n### 5. 回答前先'想象'：推理时规划提升多轮对话质量，无需重训练\n\n> 📰 **arXiv NLP**  |  ⭐ **重要性**: 61/100  |  🔗 [原文链接](https://arxiv.org/abs/2612.02814)\n\n> 🔑 **关键信息**: 🏷️ 新闻 | 🏷️ AI资讯\n\n**核心内容**: 研究提出推理时规划方法，让RLHF模型在多轮对话中回答前先进行前瞻规划，克服逐回复优化的局限，无需重新训练即可改善长程对话表现\n\n---\n\n## 📊 热门话题\n\n| 话题 | 相关新闻 | 趋势 |\n|------|---------|------|\n| 新闻 | 27条 | 📈 上升 |\n| AI资讯 | 27条 | 📈 上升 |\n| 科技新闻 | 3条 | ➡️ 稳定 |\n| 产品 | 3条 | ➡️ 稳定 |\n\n---\n\n## 🔍 分类热点\n\n### 📚 学术前沿 (5条)\n\n#### 1. LLM写长篇故事总\"人设崩塌\"？知识图谱实现角色长期记忆\n\n> 📰 **arXiv NLP**  |  ⭐ **重要性**: 61/100  |  🔗 [原文](https://arxiv.org/abs/2612.02922)\n\n> 🔑 **关键信息**: 🏷️ 新闻 | 🏷️ AI资讯\n\n**摘要**: 研究利用知识图谱持久化追踪角色设定与情节事件，解决LLM长篇生成中角色前后矛盾、性格漂移的问题，显著提升叙事连贯性\n\n---\n\n#### 2. 一张物理贴片可同时攻破多模型：自动驾驶感知安全存隐患\n\n> 📰 **arXiv CV**  |  ⭐ **重要性**: 60/100  |  🔗 [原文](https://arxiv.org/abs/2612.02676)\n\n> 🔑 **关键信息**: 🏷️ 新闻 | 🏷️ AI资讯\n\n**摘要**: 研究通过联合物理贴片同时攻击运动、几何、语义多个感知模型，实测摄像头自动驾驶系统在对抗攻击下的脆弱性，暴露安全盲区\n\n---\n\n#### 3. 给LLM做\"脑损伤\"实验：区分语义知识是丢失还是不可及\n\n> 📰 **arXiv NLP**  |  ⭐ **重要性**: 60/100  |  🔗 [原文](https://arxiv.org/abs/2612.02466)\n\n> 🔑 **关键信息**: 🏷️ 新闻 | 🏷️ AI资讯\n\n**摘要**: 研究通过选择性损伤LLM组件模拟语义性失智与语义性失语，为临床区分\"知识丢失\"与\"知识无法检索\"提供计算神经科学证据\n\n---\n\n#### 4. LIM-Fuse实现仇恨言论自动检测：锚点识别+多源信号融合\n\n> 📰 **arXiv NLP**  |  ⭐ **重要性**: 60/100  |  🔗 [原文](https://arxiv.org/abs/2612.02832)\n\n> 🔑 **关键信息**: 🏷️ 新闻 | 🏷️ AI资讯\n\n**摘要**: 研究提出锚点识别与多源融合框架，结合词典与LLM生成信号，自动定位攻击性目标词，提升仇恨言论检测精度与可解释性\n\n---\n\n#### 5. DualBO自动优化提示词：解决黑盒prompt搜索两大瓶颈\n\n> 📰 **arXiv NLP**  |  ⭐ **重要性**: 60/100  |  🔗 [原文](https://arxiv.org/abs/2612.02673)\n\n> 🔑 **关键信息**: 🏷️ 新闻 | 🏷️ AI资讯\n\n**摘要**: 针对黑盒prompt优化中候选生成质量低、选择不可靠的双重瓶颈，提出多样性感知生成与语义-行为耦合的贝叶斯优化方案\n\n---\n\n### 🛠️ 开发工具 (5条)\n\n#### 1. AI Agent记忆机制详解：用OpenAI API实现对话裁剪与摘要压缩\n\n> 📰 **Towards Data Science**  |  ⭐ **重要性**: 60/100  |  🔗 [原文](https://towardsdatascience.com/ai-agent-memory-explained-trimming-vs-summarization-with-the-openai-api/)\n\n> 🔑 **关键信息**: 🏷️ 新闻 | 🏷️ AI资讯\n\n**摘要**: 详解AI Agent如何管理超长对话：当上下文超出限制时，可裁剪旧消息或自动生成摘要保留关键信息，附可直接运行的Python实战代码\n\n---\n\n#### 2. NSA等三机构联合警告：AI已能破解现有加密系统\n\n> 📰 **The Decoder**  |  ⭐ **重要性**: 58/100  |  🔗 [原文](https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems/)\n\n> 🔑 **关键信息**: 🏷️ 新闻 | 🏷️ AI资讯\n\n**摘要**: NSA、CISA和ONCD联合警示，AI模型对现有加密体系构成新风险——美国多家公司报告其最新AI系统已能破解密码学底层的复杂数学问题\n\n---\n\n#### 3. VisionPsy2：参数量不到10亿，刷新端侧VLM性能上限\n\n> 📰 **Hugging Face**  |  ⭐ **重要性**: 57/100  |  🔗 [原文](https://huggingface.co/blog/qvac/visionpsy2-blog)\n\n> 🔑 **关键信息**: 🏷️ 新闻 | 🏷️ AI资讯\n\n**摘要**: VisionPsy2将视觉语言模型压缩至10亿参数以下，无需云端即可在手机等终端设备本地运行，为端侧多模态AI树立新性能基准\n\n---\n\n#### 4. 评论：Anthropic与OpenAI应公开其秘密内部模型\n\n> 📰 **Hacker News**  |  ⭐ **重要性**: 53/100  |  🔗 [原文](https://www.dwarkesh.com/p/no-internal-external-gap)\n\n> 🔑 **关键信息**: 🏷️ 科技新闻 | 🏷️ 产品\n\n**摘要**: 评论文章呼吁Anthropic和OpenAI释放保密的内部模型，认为公开这些模型能让外界看清AI的真实能力边界，推动整个行业透明化\n\n---\n\n#### 5. 著名黑客George Hotz改口承认：AI写的代码已超越自己\n\n> 📰 **The Decoder**  |  ⭐ **重要性**: 53/100  |  🔗 [原文](https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/)\n\n> 🔑 **关键信息**: 🏷️ 新闻 | 🏷️ AI资讯\n\n**摘要**: 半年前还称编程Agent是“昂贵错误”的George Hotz发文承认，Astra 6.2、Gemini Neon等模型的代码能力已胜过他：“AI比我聪明，且不会停下”\n\n---\n\n### 🦾 AI Agent (5条)\n\n#### 1. Momentic推出自适应AI测试Agent：产品迭代无需重写测试，解放工程师\n\n> 📰 **OpenAI Blog**  |  ⭐ **重要性**: 50/100  |  🔗 [原文](https://openai.com/business/customer-stories/momentic)\n\n> 🔑 **关键信息**: 🏷️ 新闻 | 🏷️ AI资讯\n\n**摘要**: Momentic基于GPT-6.2 Sol和GPT-6 Luna打造Agent，可自动测试工作流、挖掘Bug、诊断故障，产品变更时测试自动适配，让工程师专注核心开发。\n\n---\n\n#### 2. OpenAI向全球ChatGPT Plus用户开放Dots：跨应用主动处理日常任务\n\n> 📰 **OpenAI Blog**  |  ⭐ **重要性**: 50/100  |  🔗 [原文](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt)\n\n> 🔑 **关键信息**: 🏷️ 新闻 | 🏷️ AI资讯\n\n**摘要**: Dots现面向全球ChatGPT Plus用户开放。这款主动式AI助手可处理日常事务、跨应用协同工作，无论居家还是办公场景均可提供帮助。\n\n---\n\n#### 3. 美国成立AI工作组：推动AI红利惠及全体民众\n\n> 📰 **Hacker News**  |  ⭐ **重要性**: 48/100  |  🔗 [原文](https://www.scsp.ai/realizing-ai-promise-for-all-americans/)\n\n> 🔑 **关键信息**: 🏷️ 科技新闻 | 🏷️ 产品\n\n**摘要**: 美国宣布组建专项工作组，致力于确保AI发展成果惠及全体美国民众，推动AI价值实现普惠化落地，而非仅让少数群体受益。\n\n---\n\n#### 4. OpenAI Dots月费直降80美元：20美元Plus套餐即日起可用\n\n> 📰 **The Verge AI (RSS)**  |  ⭐ **重要性**: 46/100  |  🔗 [原文](https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign)\n\n> 🔑 **关键信息**: 🏷️ 新闻 | 🏷️ AI资讯\n\n**摘要**: OpenAI宣布Dots AI Agent即日起面向20美元/月的ChatGPT Plus用户开放。Dots于今年9月首发时仅限更高价位套餐，此次降价大幅降低使用门槛。\n\n---\n\n#### 5. OpenAI抢先Meta和Anthropic：欧洲用户率先用上常驻AI助手\n\n> 📰 **The Decoder**  |  ⭐ **重要性**: 43/100  |  🔗 [原文](https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/)\n\n> 🔑 **关键信息**: 🏷️ 新闻 | 🏷️ AI资讯\n\n**摘要**: OpenAI将Dots AI Agent推向欧洲经济区消费者，领先Meta的Muse和Anthropic的Claude Duet。这些常驻助手可持续监控关联服务，需要行动时主动提醒用户。\n\n---\n\n### 💼 企业应用 (5条)\n\n#### 1. 超越通过率：PRISM从可靠性、感知、意图三维度评估AI测试自动化\n\n> 📰 **InfoQ**  |  ⭐ **重要性**: 58/100  |  🔗 [原文](https://www.infoq.com/articles/scoring-ai-test-automation/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering)\n\n> 🔑 **关键信息**: 🏷️ 新闻 | 🏷️ AI资讯\n\n**摘要**: PRISM打破单一通过率评估模式，从可靠性（执行时机）、感知（定位正确控件）和意图（判定匹配实际结果）三个维度为AI测试自动化打分，评估结果更全面精准。\n\n---\n\n#### 2. OpenAI与SpaceX达成新协议，撤销对Cursor的断供决定\n\n> 📰 **TechCrunch AI**  |  ⭐ **重要性**: 56/100  |  🔗 [原文](https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/)\n\n> 🔑 **关键信息**: 🏷️ 新闻 | 🏷️ AI资讯\n\n**摘要**: 尽管OpenAI与SpaceX领导人之间恩怨已久，OpenAI最终还是决定不切断Cursor的服务，这意味着Cursor用户可继续获得OpenAI模型支持。\n\n---\n\n#### 3. 桑德斯宣布AI为“国家紧急状态”，呼吁国会防止“人类灾难”\n\n> 📰 **TechCrunch AI**  |  ⭐ **重要性**: 55/100  |  🔗 [原文](https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/)\n\n> 🔑 **关键信息**: 🏷️ 新闻 | 🏷️ AI资讯\n\n**摘要**: 参议员桑德斯发出严厉警告之际，AI正成为国会山焦点议题，Nvidia CEO黄仁勋正出席多场听证会接受立法者质询，AI监管讨论持续升温。\n\n---\n\n#### 4. 风电+光伏协同发力：可再生能源组合如何让电价更便宜\n\n> 📰 **MIT Technology Review**  |  ⭐ **重要性**: 48/100  |  🔗 [原文](https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/)\n\n> 🔑 **关键信息**: 🏷️ 新闻 | 🏷️ AI资讯\n\n**摘要**: 风能与太阳能优势互补，组合部署可平滑发电波动、降低电力成本。正如花生酱配果酱的经典组合，可再生能源协作能创造更大的降本价值。\n\n---\n\n#### 5. OpenAI向ChatGPT Plus用户推出Dots Agent，移动端新增专属标签页\n\n> 📰 **TechCrunch AI**  |  ⭐ **重要性**: 45/100  |  🔗 [原文](https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/)\n\n> 🔑 **关键信息**: 🏷️ 新闻 | 🏷️ AI资讯\n\n**摘要**: OpenAI向ChatGPT Plus订阅用户全面开放Dots Agent功能，并同步更新移动端界面设计，新增Dots专属标签页让功能入口更直观易用。\n\n---\n\n### 🌐 消费产品 (5条)\n\n#### 1. Anthropic、OpenAI等科技巨头联手敦促：紧急升级加密标准\n\n> 📰 **The Verge AI (RSS)**  |  ⭐ **重要性**: 57/100  |  🔗 [原文](https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement)\n\n> 🔑 **关键信息**: 🏷️ 新闻 | 🏷️ AI资讯\n\n**摘要**: 多家美国科技巨头组成联盟，呼吁各组织尽快在系统中采用先进加密标准，响应美国政府加强安全防护的指导意见，为量子计算时代提前布局\n\n---\n\n#### 2. 八大科技巨头联合声明：加速采用NIST后量子加密标准\n\n> 📰 **OpenAI Blog**  |  ⭐ **重要性**: 50/100  |  🔗 [原文](https://openai.com/index/joint-statement-post-quantum-cryptography)\n\n> 🔑 **关键信息**: 🏷️ 新闻 | 🏷️ AI资讯\n\n**摘要**: Amazon、Apple、Google、Microsoft、OpenAI等八巨头联合支持美国号召，加速迁移至NIST后量子加密标准，防御未来量子计算机的解密攻击\n\n---\n\n#### 3. GoDaddy用OpenAI Daybreak提效安全工作：代码审查到红队测试全面加速\n\n> 📰 **OpenAI Blog**  |  ⭐ **重要性**: 49/100  |  🔗 [原文](https://openai.com/business/customer-stories/godaddy)\n\n> 🔑 **关键信息**: 🏷️ 新闻 | 🏷️ AI资讯\n\n**摘要**: GoDaddy将OpenAI Daybreak融入日常安全流程，加速代码审查与漏洞分类，强化红队演练能力，并将安全测试深度整合进产品开发环节\n\n---\n\n#### 4. Google推出Gemini 4 Live语音模型：响应快3倍，可主动接话\n\n> 📰 **The Verge AI (RSS)**  |  ⭐ **重要性**: 45/100  |  🔗 [原文](https://www.theverge.com/tech/1048977/google-gemini-4-live-launch)\n\n> 🔑 **关键信息**: 🏷️ 新闻 | 🏷️ AI资讯\n\n**摘要**: Google发布新一代语音AI模型Gemini 4 Live，响应速度较上代提升3倍，甚至能在用户说完前主动回应，语音交互体验更接近真人对话\n\n---\n\n#### 5. NVIDIA Groq 3 LPX可运行低延迟量子工作负载，革新纠错解码\n\n> 📰 **NVIDIA Blog**  |  ⭐ **重要性**: 42/100  |  🔗 [原文](https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/)\n\n> 🔑 **关键信息**: 🏷️ 新闻 | 🏷️ AI资讯\n\n**摘要**: NVIDIA Groq 3 LPX专为低延迟AI推理设计，其LPU处理器为量子纠错解码提供全新方案，助力实时运行量子工作负载，推动量子计算实用化\n\n---\n\n### 📰 行业资讯 (5条)\n\n#### 1. Scikit-LLM分类器校准实战：教你判断何时该信任LLM预测\n\n> 📰 **Machine Learning Mastery**  |  ⭐ **重要性**: 58/100  |  🔗 [原文](https://machinelearningmastery.com/calibrating-scikit-llm-classifiers-knowing-when-to-trust-an-llm-prediction/)\n\n> 🔑 **关键信息**: 🏷️ 新闻 | 🏷️ AI资讯\n\n**摘要**: LLM存在典型的过度自信问题，模型给出的预测未必可靠。本文详解Scikit-LLM分类器校准方法，帮开发者识别可信预测，有效降低误判风险\n\n---\n\n#### 2. 黄仁勋丑闻持续发酵：国会作证期间更多内幕被曝\n\n> 📰 **Wired AI**  |  ⭐ **重要性**: 58/100  |  🔗 [原文](https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/)\n\n> 🔑 **关键信息**: 🏷️ 新闻 | 🏷️ AI资讯\n\n**摘要**: 英伟达CEO黄仁勋本周在国会作证，其个人与英伟达涉嫌的利益纠葛不断有新信息曝光。随着调查深入，这起丑闻正对英伟达声誉造成持续冲击\n\n---\n\n#### 3. WireGuard v2亮相：引入后量子加密，抵御未来量子攻击\n\n> 📰 **Hacker News**  |  ⭐ **重要性**: 53/100  |  🔗 [原文](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html)\n\n> 🔑 **关键信息**: 🏷️ 科技新闻 | 🏷️ 产品\n\n**摘要**: WireGuard v2携后量子加密技术发布，VPN安全防护提前应对量子计算威胁。同期AI领域亦有持续新发现，一文速览安全与AI最新进展\n\n---\n\n#### 4. 对标200亿美元独角兽Mercor：中国玩家把高阶数据做成10倍增长\n\n> 📰 **量子位**  |  ⭐ **重要性**: 52/100  |  🔗 [原文](https://www.qbitai.com/2026/12/514545.html)\n\n> 🔑 **关键信息**: 🏷️ 新闻 | 🏷️ AI资讯\n\n**摘要**: AI数据行业游戏规则生变。中国团队对标估值200亿美元的Mercor，在高阶数据服务领域实现10倍增长，本土玩家正重塑全球竞争格局\n\n---\n\n#### 5. 太初元碁联手北航杭研院，异构智能计算联合实验室落地杭州\n\n> 📰 **量子位**  |  ⭐ **重要性**: 52/100  |  🔗 [原文](https://www.qbitai.com/2026/12/514527.html)\n\n> 🔑 **关键信息**: 🏷️ 新闻 | 🏷️ AI资讯\n\n**摘要**: 异构智能计算联合实验室在浙江杭州正式揭牌。校企双方将整合产学研资源，围绕异构计算架构开展技术攻关，加速智能算力落地\n\n---\n\n## 📚 数据来源\n\n- **TechCrunch AI**: 15条\n- **Hacker News**: 18条\n- **MIT Technology Review**: 10条\n- **OpenAI Blog**: 15条\n- **BAIR Blog**: 10条\n- **Microsoft Research**: 10条\n- **KDnuggets**: 10条\n- **AI Business**: 12条\n- **The Gradient**: 8条\n- **InfoQ**: 12条\n- **Hugging Face**: 10条\n- **The Decoder**: 10条\n- **量子位**: 10条\n- **Wired AI**: 10条\n- **Google AI Blog (RSS)**: 10条\n- **Google DeepMind**: 10条\n- **arXiv NLP**: 15条\n- **arXiv CV**: 15条\n- **Towards Data Science**: 15条\n- **NVIDIA Blog**: 15条\n- **AWS ML Blog**: 15条\n- **The Verge AI (RSS)**: 10条\n- **Ars Technica**: 15条\n- **Machine Learning Mastery**: 10条\n\n---\n\n*🤖 Generated by [ContentForge AI](https://github.com/devfoxaicn/content-forge-ai)*\n"
+}
